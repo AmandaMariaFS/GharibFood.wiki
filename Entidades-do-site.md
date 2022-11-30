@@ -1,4 +1,3 @@
-# Entidades do site
 
 * Receitas (id, nome, imagem, text_alt, categoria, continente, 
 video, preparo, curiosidade, tempo, rendimento, favoritos, estrelas, comentarios)
